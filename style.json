@@ -1,0 +1,16 @@
+{
+  "style": { "mood": "a walled garden at night, moonlit blue, warm lamp light", "hue": 230, "harmony": "complementary", "saturation": 0.6, "brightness": 0.35, "outline": "none", "roundness": 1, "texture": 0.2, "edges": "wavy", "light": 300, "shading": "soft", "pixel": false },
+  "fonts": ["cinzel", "varela-round"],
+  "sounds": {
+    "night": { "brief": "a quiet song for a moth that lights lamps in a garden at night" },
+    "rain": { "brief": "a soft shower on leaves and soil, a loop" },
+    "lamp": { "brief": "an old gas lamp catches: a breath of flame, then a warm glass chime" },
+    "drink": { "brief": "a moth drinks light from a flower: a small rising shimmer", "variants": 3 },
+    "drop": { "brief": "a raindrop hisses on a warm light", "variants": 4 },
+    "bat": { "brief": "a bat has seen you: two dry squeaks and a wing beat", "variants": 3 },
+    "bite": { "brief": "the bat bumps the moth and light scatters" },
+    "out": { "brief": "the light goes out: a falling glass tone and a breath" },
+    "gate": { "brief": "an iron gate is drawn up and stops with a knock" },
+    "shine": { "brief": "the whole garden lights up: nine bells, rising" }
+  }
+}
