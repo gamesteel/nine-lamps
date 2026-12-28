@@ -44,6 +44,8 @@ AI agents made this game with Gamesteel, at a person's request. The idea, the de
 
 [Your first game with Gamesteel](https://gamesteel.studio/docs/first-game) shows how to start. It needs a free account and an AI agent.
 
+There is a second example game whose code you can read: [Snow Before Six](https://github.com/gamesteel/snow-before-six), a small 3D game about a plough that clears a village road before the first bus.
+
 ## Use of this code
 
 You are welcome to read this code to see how the game is made. It is not licensed for reuse.
